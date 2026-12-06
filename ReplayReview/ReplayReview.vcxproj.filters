@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="Source Files">
@@ -21,58 +21,58 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Chevron.cpp">
+    <ClCompile Include="RenderingTools\Objects\Chevron.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Circle.cpp">
+    <ClCompile Include="RenderingTools\Objects\Circle.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Circle2D.cpp">
+    <ClCompile Include="RenderingTools\Objects\Circle2D.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Cone.cpp">
+    <ClCompile Include="RenderingTools\Objects\Cone.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Cube.cpp">
+    <ClCompile Include="RenderingTools\Objects\Cube.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Cylinder.cpp">
+    <ClCompile Include="RenderingTools\Objects\Cylinder.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Frustum.cpp">
+    <ClCompile Include="RenderingTools\Objects\Frustum.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Grid.cpp">
+    <ClCompile Include="RenderingTools\Objects\Grid.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Line.cpp">
+    <ClCompile Include="RenderingTools\Objects\Line.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Matrix3.cpp">
+    <ClCompile Include="RenderingTools\Objects\Matrix3.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Plane.cpp">
+    <ClCompile Include="RenderingTools\Objects\Plane.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Sphere.cpp">
+    <ClCompile Include="RenderingTools\Objects\Sphere.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\Triangle.cpp">
+    <ClCompile Include="RenderingTools\Objects\Triangle.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Objects\VisualCamera.cpp">
+    <ClCompile Include="RenderingTools\Objects\VisualCamera.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Extra\CanvasExtensions.cpp">
+    <ClCompile Include="RenderingTools\Extra\CanvasExtensions.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Extra\RenderingAssistant.cpp">
+    <ClCompile Include="RenderingTools\Extra\RenderingAssistant.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Extra\RenderingMath.cpp">
+    <ClCompile Include="RenderingTools\Extra\RenderingMath.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\RenderingTools-master\Extra\WrapperStructsExtensions.cpp">
+    <ClCompile Include="RenderingTools\Extra\WrapperStructsExtensions.cpp">
       <Filter>Resource Files</Filter>
     </ClCompile>
     <ClCompile Include="HUD.cpp">
@@ -104,61 +104,61 @@
     <ClInclude Include="HUD.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Chevron.h">
+    <ClInclude Include="RenderingTools\Objects\Chevron.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Circle.h">
+    <ClInclude Include="RenderingTools\Objects\Circle.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Circle2D.h">
+    <ClInclude Include="RenderingTools\Objects\Circle2D.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Cone.h">
+    <ClInclude Include="RenderingTools\Objects\Cone.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Cube.h">
+    <ClInclude Include="RenderingTools\Objects\Cube.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Cylinder.h">
+    <ClInclude Include="RenderingTools\Objects\Cylinder.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Frustum.h">
+    <ClInclude Include="RenderingTools\Objects\Frustum.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Grid.h">
+    <ClInclude Include="RenderingTools\Objects\Grid.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Line.h">
+    <ClInclude Include="RenderingTools\Objects\Line.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Matrix3.h">
+    <ClInclude Include="RenderingTools\Objects\Matrix3.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Plane.h">
+    <ClInclude Include="RenderingTools\Objects\Plane.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Sphere.h">
+    <ClInclude Include="RenderingTools\Objects\Sphere.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\Triangle.h">
+    <ClInclude Include="RenderingTools\Objects\Triangle.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Objects\VisualCamera.h">
+    <ClInclude Include="RenderingTools\Objects\VisualCamera.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\RenderingTools.h">
+    <ClInclude Include="RenderingTools\RenderingTools.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Extra\CanvasExtensions.h">
+    <ClInclude Include="RenderingTools\Extra\CanvasExtensions.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Extra\RenderingAssistant.h">
+    <ClInclude Include="RenderingTools\Extra\RenderingAssistant.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Extra\RenderingMath.h">
+    <ClInclude Include="RenderingTools\Extra\RenderingMath.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\RenderingTools-master\Extra\WrapperStructsExtensions.h">
+    <ClInclude Include="RenderingTools\Extra\WrapperStructsExtensions.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
     <ClInclude Include="ReplayReview.h">

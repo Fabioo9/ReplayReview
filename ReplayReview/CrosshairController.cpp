@@ -1,5 +1,6 @@
 #include "pch.h"
 #include "CrosshairController.h"
+#include "PlayLineController.h"
 #include "HUD.h"
 
 
@@ -18,7 +19,7 @@ void CrosshairController::OnShowCrosshair(vector<string> params) {
 
 void CrosshairController::ShowCrosshair(CanvasWrapper canvas) {
 	
-	canvas.SetColor(255, 255, 255, 255);
+	canvas.SetColor(*playLineColor);
 
 	Vector2 center = canvas.GetSize() / 2.0;
 

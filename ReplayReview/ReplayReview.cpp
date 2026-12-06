@@ -10,6 +10,7 @@
 #include <math.h>
 #include <RenderingTools.h>
 #include <map>
+#include "imgui/imgui.h"
 
 using namespace std;
 
@@ -57,7 +58,12 @@ void ReplayReview::onLoad()
 	cvarManager->setBind("C", "clear_line");
 	cvarManager->setBind("O", "hide_hud");
 	
-	gameWrapper->RegisterDrawable(bind(&ReplayReview::Render, this, std::placeholders::_1));
+	cvarManager->registerCvar("replayreview_line_width", "1", "Spessore delle linee disegnate", true, true, 1, true, 20).bindTo(playLineWidth);
+    cvarManager->registerCvar("replayreview_line_color", "(255, 255, 0, 255)", "Colore delle linee disegnate").bindTo(playLineColor);
+    cvarManager->registerNotifier("replayreview_next_color", std::bind(&PlayLineController::OnNextColor, playLineController, std::placeholders::_1), "Passa al colore successivo", PERMISSION_REPLAY);
+    cvarManager->setBind("N", "replayreview_next_color");
+
+    gameWrapper->RegisterDrawable(bind(&ReplayReview::Render, this, std::placeholders::_1));
 
 	gameWrapper->HookEventWithCaller<ActorWrapper>("Function TAGame.GameViewportClient_TA.HandleKeyPress", std::bind(&CameraFocusController::SetFocusedPlayer, cameraFocusController, std::placeholders::_1, std::placeholders::_2, std::placeholders::_3));
 
@@ -85,4 +91,46 @@ void ReplayReview::Render(CanvasWrapper canvas) {
 void ReplayReview::onUnload()
 {
 
+}
+
+void ReplayReview::RenderSettings()
+{
+    CVarWrapper widthCvar = cvarManager->getCvar("replayreview_line_width");
+    CVarWrapper colorCvar = cvarManager->getCvar("replayreview_line_color");
+    if (!widthCvar || !colorCvar) {
+        return;
+    }
+
+    float width = widthCvar.getFloatValue();
+    if (ImGui::SliderFloat("Spessore linea", &width, 1.0f, 20.0f, "%.1f")) {
+        widthCvar.setValue(width);
+    }
+
+    LinearColor color = colorCvar.getColorValue() / 255;
+    if (ImGui::ColorEdit4("Colore linea", &color.R)) {
+        colorCvar.setValue(color * 255);
+    }
+
+    ImGui::Text("Colori rapidi (in replay il tasto N li scorre):");
+    for (size_t i = 0; i < presetColors.size(); i++) {
+        const LinearColor& c = presetColors[i];
+        if (i > 0) {
+            ImGui::SameLine();
+        }
+        ImGui::PushID(static_cast<int>(i));
+        if (ImGui::ColorButton("##preset", ImVec4(c.R / 255, c.G / 255, c.B / 255, c.A / 255), 0, ImVec2(32, 32))) {
+            colorCvar.setValue(c);
+        }
+        ImGui::PopID();
+    }
+}
+
+std::string ReplayReview::GetPluginName()
+{
+    return "Replay Review Plus";
+}
+
+void ReplayReview::SetImGuiContext(uintptr_t ctx)
+{
+    ImGui::SetCurrentContext(reinterpret_cast<ImGuiContext*>(ctx));
 }
